@@ -889,6 +889,60 @@ pub fn json_objects_in<'a>(json: &'a str, key: &str) -> Vec<&'a str> {
 	objects
 }
 
+/// The members of the object under `key` whose values are objects, as (unescaped name,
+/// object). Empty when `key` is missing or holds something other than an object, such as
+/// the empty array the site sends instead of an empty object.
+pub fn json_object_entries<'a>(json: &'a str, key: &str) -> Vec<(String, &'a str)> {
+	let mut entries = Vec::new();
+	let marker = format!("\"{key}\":{{");
+	let Some(at) = json.find(&marker) else {
+		return entries;
+	};
+	let body = &json[at + marker.len()..];
+	let (mut depth, mut start) = (0usize, 0usize);
+	let (mut in_string, mut escaped) = (false, false);
+	// The last string seen directly inside the outer object, and where it began.
+	let (mut string_start, mut name): (usize, Option<String>) = (0, None);
+	for (i, ch) in body.char_indices() {
+		if in_string {
+			if escaped {
+				escaped = false;
+			} else if ch == '\\' {
+				escaped = true;
+			} else if ch == '"' {
+				in_string = false;
+				if depth == 0 {
+					name = Some(json_unescape(&body[string_start..i]));
+				}
+			}
+			continue;
+		}
+		match ch {
+			'"' => {
+				in_string = true;
+				string_start = i + 1;
+			}
+			'{' | '[' => {
+				if depth == 0 {
+					start = i;
+				}
+				depth += 1;
+			}
+			'}' | ']' if depth > 0 => {
+				depth -= 1;
+				if depth == 0 && ch == '}' {
+					if let Some(name) = name.take() {
+						entries.push((name, &body[start..=i]));
+					}
+				}
+			}
+			'}' => break,
+			_ => {}
+		}
+	}
+	entries
+}
+
 pub fn json_unescape(raw: &str) -> String {
 	let mut out = String::with_capacity(raw.len());
 	let mut chars = raw.chars();
