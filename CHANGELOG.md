@@ -123,7 +123,7 @@
 
 | 日期 | 版本 | 更新內容 | 相關紀錄 |
 |---|---|---|---|
-| 2026-12-01 | v6 | 新增「顯示 AI 上色」設定（預設關），登入後網站已上色完成的作品會顯示彩色版，可與 AI 翻譯同時開啟。 | |
+| 2026-12-01 | v6 | 新增「顯示 AI 上色」設定（預設關），登入後網站已上色完成的作品會顯示彩色版，可與 AI 翻譯同時開啟。 | [PR #66][pr66] |
 | 2026-11-03 | v5 | 新增「AI 翻譯」設定（預設關閉，須登入）：日語的同人誌、單行本、雜誌可在閱讀時顯示網站已翻好的繁體或簡體譯文。 | [PR #46][pr46] |
 | 2026-11-01 | v4 | 新增兩個鏡像網域。列表不再重複列出合集內的單話。 | [PR #42][pr42] |
 | 2026-10-30 | v3 | 支援網頁登入後閱讀韓漫，韓漫合集依章節呈現。 | [PR #39][pr39] |
@@ -452,3 +452,4 @@
 [pr63]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/63
 [pr64]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/64
 [pr65]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/65
+[pr66]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/66
