@@ -11,6 +11,7 @@ use aidoku::{
 };
 
 mod auth;
+mod colorize;
 mod helper;
 mod translate;
 
@@ -195,13 +196,34 @@ impl Source for WnacgSource {
 			_ => Vec::new(),
 		};
 
+		// Another request, sent after the earlier ones have returned: the site's coloured version
+		// of the pages. Albums nobody coloured answer an empty list and the pages stay as
+		// they are; like the translation it never makes the chapter fail.
+		let mut coloured = if colorize::enabled() && auth::is_logged_in() {
+			fetch_text(&colorize::result_url(&chapter.key))
+				.map(|json| colorize::parse_result(&json))
+				.unwrap_or_default()
+		} else {
+			Vec::new()
+		};
+
 		Ok(images
 			.into_iter()
 			.map(|image: String| {
-				let boxes = translate::page_key(&image).and_then(|key| {
-					let at = translated.iter().position(|(path, _)| *path == key)?;
+				// Both answers are keyed by the original page, so the key is taken before
+				// the image is swapped for its coloured version.
+				let key = translate::page_key(&image);
+				let boxes = key.as_ref().and_then(|key| {
+					let at = translated.iter().position(|(path, _)| path == key)?;
 					Some(translated.swap_remove(at).1)
 				});
+				let image = key
+					.as_ref()
+					.and_then(|key| {
+						let at = coloured.iter().position(|(path, _)| path == key)?;
+						Some(coloured.swap_remove(at).1)
+					})
+					.unwrap_or(image);
 				Page {
 					content: match boxes {
 						Some(boxes) => {
