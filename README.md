@@ -50,7 +50,7 @@ MIWU迷霧漫畫、18漫畫整站都有 Cloudflare 驗證，App 常常要驗證�
 - [vomic漫](https://www.vomicmh.com/)（閱讀需帳密登入，可切換原圖畫質）
 - [嗶哩輕小說](https://tw.linovelib.com/)
 - [漫網](https://www.manwang.net/)
-- [MIWU迷霧漫畫](https://miwumh.com/)（需帳號密碼登入才看得到作品，可自訂網址，站方有 Cloudflare 驗證，載入不出內容時可在設定頁手動通過驗證，可搭配自架的 Cloudflare 轉發伺服器，**⚠ 站方會偵測並封鎖使用第三方工具的帳號，登入閱讀或下載可能導致封號，請自行評估**）
+- [MIWU迷霧漫畫](https://miwumh.com/)（需帳號密碼登入才看得到作品，可自訂網址，站方有 Cloudflare 驗證，章節打不開時可在設定頁手動通過驗證，可搭配自架的 Cloudflare 轉發伺服器，**⚠ 站方會偵測並封鎖使用第三方工具的帳號，登入閱讀或下載可能導致封號，請自行評估**）
 - [漫畫1234](https://m.wmh1234.com/)
 - [漫畫客](http://yumanhua.com/)
 - [W漫畫](https://www.wmanhua.com/)
