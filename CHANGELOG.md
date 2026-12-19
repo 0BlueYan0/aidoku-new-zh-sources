@@ -272,6 +272,7 @@
 
 | 日期 | 版本 | 更新內容 | 相關紀錄 |
 |---|---|---|---|
+| 2026-12-19 | v3 | 網址選單可切換 miwumh.com、miwumiwu.cv、miwumh1.cv，設定頁每個網址各有一個「通過驗證」按鈕。存過帳號密碼時，換網址後會自動登入。修正沒有設定轉發伺服器時登入失敗。站方新增的「動畫」分類是影片，App 無法播放，列表與搜尋不再顯示這類作品，篩選器也拿掉「動畫」。首頁整個被擋住時改成顯示錯誤，不再只是空白。 | [PR #69][pr69] |
 | 2026-12-02 | v2 | 沒有設定轉發伺服器時，首頁、搜尋、詳情、登入與閱讀不再被 Cloudflare 驗證擋住、載入不出內容。設定頁的「通過驗證」改成章節打不開時才需要按，「清除驗證」改名為「重設驗證」。需要 App 0.9.0 以上。 | [PR #67][pr67] |
 | 2026-11-28 | v1 | 新增來源，網址為 miwumh.com。整站要登入才看得到作品，未登入時會顯示錯誤。狀態篩選多了休刊與即將推出，列表名稱照新站。閱讀時圖片主機也有 Cloudflare 驗證，第一次開一話會跳出驗證視窗，通過後一段時間內不再跳，設了轉發伺服器則不會跳。 | [PR #65][pr65] |
 
@@ -455,3 +456,4 @@
 [pr65]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/65
 [pr66]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/66
 [pr67]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/67
+[pr69]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/69
