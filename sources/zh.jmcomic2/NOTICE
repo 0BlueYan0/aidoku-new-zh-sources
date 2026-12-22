@@ -1,0 +1,14 @@
+zh.jmcomic2 is adapted from the zh.jmcomic source in Aidoku-Community/sources
+(sources/zh.jmcomic, commit e05c8c9).
+
+Copyright 2025 Aidoku community source contributors
+
+The upstream repository is dual licensed under the Apache License, Version 2.0 and the
+MIT License. This source uses it under the Apache License, Version 2.0.
+
+Original repository: https://github.com/Aidoku-Community/sources
+License text: https://www.apache.org/licenses/LICENSE-2.0
+
+Changes: a line menu and an own API domain in the settings, the fifth line of the site's
+list, timeouts for the line list and line checks, a full refresh after login, an error for
+chapters without content, and two tag filter options removed.

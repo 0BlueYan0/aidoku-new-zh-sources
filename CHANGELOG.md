@@ -6,7 +6,7 @@
 
 ## 來源索引
 
-目前收錄 23 個來源。點選來源名稱可查看歷次更新，各來源表格的第一列就是目前版本。
+目前收錄 24 個來源。點選來源名稱可查看歷次更新，各來源表格的第一列就是目前版本。
 
 | 來源 | 來源 ID |
 |---|---|
@@ -33,6 +33,7 @@
 | [漫蛙漫畫](#zhmanwa) | `zh.manwa` |
 | [嗶咔漫畫 (new-zh)](#zhpicacomic2) | `zh.picacomic2` |
 | [NoyAcg (new-zh)](#zhnoyacg2) | `zh.noyacg2` |
+| [禁漫天堂 (new-zh)](#zhjmcomic2) | `zh.jmcomic2` |
 
 ## 各來源更新
 
@@ -370,6 +371,16 @@
 |---|---|---|---|
 | 2026-11-22 | v1 | 新增來源。可以設定封鎖關鍵字，標題、作者或標籤含有關鍵字的作品不會顯示，也能填 NID 封鎖單一作品。設定頁顯示帳號資訊（積分、今日簽到），切換分流伺服器後自動重新登入。與官方 NoyAcg 來源 `zh.noyacg` 不同 ID，可以同時安裝。 | [issue #62][issue62]、[PR #63][pr63] |
 
+<a id="zhjmcomic2"></a>
+
+### 禁漫天堂 (new-zh)
+
+`zh.jmcomic2`
+
+| 日期 | 版本 | 更新內容 | 相關紀錄 |
+|---|---|---|---|
+| 2026-12-22 | v1 | 新增來源。設定頁可以切換線路1 到線路5，也能自己填 API 網域，選的線路連不上時自動改用下一條。與官方禁漫天堂來源 `zh.jmcomic` 不同 ID，可以同時安裝。 | [issue #68][issue68] |
+
 ## 共通更新
 
 ### 2026-11-10：讀不了的章節會鎖住，章節填入卷號
@@ -457,3 +468,4 @@
 [pr66]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/66
 [pr67]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/67
 [pr69]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/69
+[issue68]: https://github.com/0BlueYan0/aidoku-new-zh-sources/issues/68

@@ -57,3 +57,4 @@ MIWU迷霧漫畫、18漫畫整站都有 Cloudflare 驗證，App 常常要驗證�
 - [漫蛙漫畫](https://manwacn.cc/)（可用帳號密碼登入，設定頁顯示會員與 VIP 狀態，支援八個鏡像網域，也可自訂網址）
 - [嗶咔漫畫 (new-zh)](https://picawang.com/)（可用帳號密碼登入，設定頁顯示帳號資訊，可切換代理線路，可依標籤與分類屏蔽作品）
 - [NoyAcg (new-zh)](https://noymanga.com/)（需帳密登入，可依標題、作者、標籤封鎖作品）
+- [禁漫天堂 (new-zh)](https://18comic.vip/)（可切換五條線路，也可自訂網址）
