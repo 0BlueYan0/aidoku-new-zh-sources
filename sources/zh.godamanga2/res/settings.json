@@ -1,0 +1,42 @@
+[
+	{
+		"type": "group",
+		"footer": "站方換域名時可自行填入完整網址，留空則使用上方選擇的網址。",
+		"items": [
+			{
+				"type": "text",
+				"key": "customBaseUrl",
+				"title": "自訂網址",
+				"placeholder": "https://godamh.com",
+				"refreshes": [
+					"content",
+					"listings"
+				]
+			}
+		]
+	},
+	{
+		"type": "group",
+		"title": "圖片線路",
+		"footer": "看不到圖片或載入很慢時，可以換另一條線路，再重新打開這一話。",
+		"items": [
+			{
+				"type": "select",
+				"key": "image_route",
+				"title": "線路",
+				"values": [
+					"c",
+					"t"
+				],
+				"titles": [
+					"主線路",
+					"備用線路"
+				],
+				"default": "c",
+				"refreshes": [
+					"content"
+				]
+			}
+		]
+	}
+]

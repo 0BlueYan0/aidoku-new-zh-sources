@@ -1,0 +1,41 @@
+{
+	"info": {
+		"id": "zh.godamanga2",
+		"name": "G站漫畫 (new-zh)",
+		"version": 1,
+		"urls": [
+			"https://godamh.com",
+			"https://baozimh.org",
+			"https://m.baozimh.org",
+			"https://bzmh.org",
+			"https://m.bzmh.org",
+			"https://g-mh.org",
+			"https://m.g-mh.org",
+			"https://m.baozimh.one"
+		],
+		"contentRating": 1,
+		"languages": [
+			"zh"
+		],
+		"minAppVersion": "0.7.1"
+	},
+	"config": {
+		"allowsBaseUrlSelect": true,
+		"hidesFiltersWhileSearching": true,
+		"supportsTagSearch": true
+	},
+	"listings": [
+		{
+			"id": "hots",
+			"name": "人氣推薦"
+		},
+		{
+			"id": "dayup",
+			"name": "熱門更新"
+		},
+		{
+			"id": "newss",
+			"name": "最新上架"
+		}
+	]
+}
