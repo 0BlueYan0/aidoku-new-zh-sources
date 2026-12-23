@@ -390,7 +390,7 @@
 
 | 日期 | 版本 | 更新內容 | 相關紀錄 |
 |---|---|---|---|
-| 2026-12-23 | v1 | 新增來源。可以切換八個網址，也能自訂網址，圖片可以選主線路或備用線路。與官方 G站漫畫來源 `zh.godamanga` 不同 ID，可以同時安裝。 | [issue #71][issue71] |
+| 2026-12-23 | v1 | 新增來源。可以切換八個網址，也能自訂網址，圖片可以選主線路或備用線路。與官方 G站漫畫來源 `zh.godamanga` 不同 ID，可以同時安裝。 | [issue #71][issue71]、[PR #72][pr72] |
 
 ## 共通更新
 
@@ -480,5 +480,6 @@
 [pr67]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/67
 [pr69]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/69
 [pr70]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/70
+[pr72]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/72
 [issue68]: https://github.com/0BlueYan0/aidoku-new-zh-sources/issues/68
 [issue71]: https://github.com/0BlueYan0/aidoku-new-zh-sources/issues/71
