@@ -6,7 +6,7 @@
 
 ## 來源索引
 
-目前收錄 24 個來源。點選來源名稱可查看歷次更新，各來源表格的第一列就是目前版本。
+目前收錄 25 個來源。點選來源名稱可查看歷次更新，各來源表格的第一列就是目前版本。
 
 | 來源 | 來源 ID |
 |---|---|
@@ -34,6 +34,7 @@
 | [嗶咔漫畫 (new-zh)](#zhpicacomic2) | `zh.picacomic2` |
 | [NoyAcg (new-zh)](#zhnoyacg2) | `zh.noyacg2` |
 | [禁漫天堂 (new-zh)](#zhjmcomic2) | `zh.jmcomic2` |
+| [G站漫畫 (new-zh)](#zhgodamanga2) | `zh.godamanga2` |
 
 ## 各來源更新
 
@@ -379,7 +380,17 @@
 
 | 日期 | 版本 | 更新內容 | 相關紀錄 |
 |---|---|---|---|
-| 2026-12-22 | v1 | 新增來源。設定頁可以切換線路1 到線路5，也能自己填 API 網域，選的線路連不上時自動改用下一條。與官方禁漫天堂來源 `zh.jmcomic` 不同 ID，可以同時安裝。 | [issue #68][issue68] |
+| 2026-12-22 | v1 | 新增來源。設定頁可以切換線路1 到線路5，也能自己填 API 網域，選的線路連不上時自動改用下一條。與官方禁漫天堂來源 `zh.jmcomic` 不同 ID，可以同時安裝。 | [issue #68][issue68]、[PR #70][pr70] |
+
+<a id="zhgodamanga2"></a>
+
+### G站漫畫 (new-zh)
+
+`zh.godamanga2`
+
+| 日期 | 版本 | 更新內容 | 相關紀錄 |
+|---|---|---|---|
+| 2026-12-23 | v1 | 新增來源。可以切換八個網址，也能自訂網址，圖片可以選主線路或備用線路。與官方 G站漫畫來源 `zh.godamanga` 不同 ID，可以同時安裝。 | [issue #71][issue71] |
 
 ## 共通更新
 
@@ -468,4 +479,6 @@
 [pr66]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/66
 [pr67]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/67
 [pr69]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/69
+[pr70]: https://github.com/0BlueYan0/aidoku-new-zh-sources/pull/70
 [issue68]: https://github.com/0BlueYan0/aidoku-new-zh-sources/issues/68
+[issue71]: https://github.com/0BlueYan0/aidoku-new-zh-sources/issues/71
